@@ -6,7 +6,7 @@
 
 注：明記しない場合はすべて `GET` メソッドのみ受け付けます。将来的に、`GET` 以外のリクエストに対しては `405 Method Not Allowed` ステータスコードを返します。
 
-- [[/servers|types/servers]]
+- [[/servers|servers]]
 - [[/fansites|fansites]]
 - [[/version|version]]
 - [[/health|health]]
@@ -16,7 +16,7 @@
 
 エラーステータスを除く全てのエンドポイントで `application/json` 形式で返却されます。
 
-- [[Server型|serverType]]
+- [[Server型|types/serverType]]
 - [[Fansite型|fansiteType]]
 - [[Version型|versionMap]]
 - [[Health型|healthMap]]
