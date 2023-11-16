@@ -16,7 +16,7 @@
 
 エラーステータスを除く全てのエンドポイントで `application/json` 形式で返却されます。
 
-- [[Server型|types/serverType]]
+- [[Server型|serverType]]
 - [[Fansite型|fansiteType]]
 - [[Version型|versionMap]]
 - [[Health型|healthMap]]
