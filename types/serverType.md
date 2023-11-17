@@ -63,5 +63,5 @@
 
 ## 関連リソース
 
-- [wikiホーム|Home]
-- [fansite型|fansiteType]
+- [[wikiホーム|Home]]
+- [[fansite型|fansiteType]]

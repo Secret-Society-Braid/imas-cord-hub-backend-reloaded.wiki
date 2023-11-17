@@ -52,5 +52,5 @@
 
 ## 関連リソース
 
-- [wikiホーム|Home]
-- [サーバー型情報|serverType]
+- [[wikiホーム|Home]]
+- [[サーバー型情報|serverType]]
